@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kruche ciasteczka czekoladowo-pomarańczowe",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/kruche-ciasteczka-czekoladowo-pomaranczowe.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Oliver"
+  },
+  "datePublished": "2025-05-20",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M",
+  "recipeYield": "12 ciasteczek",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie",
+    "5 Składników"
+  ],
+  "recipeIngredient": [
+    "150 g masła w temperaturze pokojowej",
+    "200 g mąki pszennej",
+    "50 g drobnego cukru trzcinowego i więcej do posypania",
+    "1 pomarańcza",
+    "100 g gorzkiej czekolady (70%)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzej piekarnik do 190°C."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Posmaruj oliwą kwadratową formę o boku 20 cm i wyściel ją papierem do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W misce wymieszaj masło, mąkę, cukier oraz drobno startą skórkę z połowy pomarańczy, rozcierając składniki między kciukiem a palcem wskazującym."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uformuj bryłę ciasta, ale jej nie wyrabiaj."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyłóż ciastem dno przygotowanej formy tak, aby miało grubość około 1 cm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ponakłuwaj ciasto gęsto widelcem i piecz około 20 minut, aż lekko się przyrumieni."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjmij ciasto z piekarnika, posyp odrobiną cukru trzcinowego i zostaw do wystygnięcia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W międzyczasie rozpuść czekoladę w misce żaroodpornej ustawionej na garnku z lekko bulgoczącą wodą, po czym zdejmij miskę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pokrój ciasto na 12 podłużnych kawałków i ułóż je na kratce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Polej ciastka czekoladą i posyp drobno startą skórką z reszty pomarańczy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pokrój pozostały owoc i podawaj obok ciastek."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 ciasteczko",
+    "calories": "188 kcal",
+    "fatContent": "11.6 g",
+    "saturatedFatContent": "7.3 g",
+    "carbohydrateContent": "20 g",
+    "sugarContent": "7.3 g",
+    "proteinContent": "1.9 g",
+    "fiberContent": "0 g",
+    "sodiumContent": "0 mg"
+  }
+}

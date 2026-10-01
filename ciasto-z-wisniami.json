@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasto z wiśniami",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasto-z-wisniami.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT25M",
+  "cookTime": "PT45M",
+  "totalTime": "PT1H10M",
+  "recipeYield": "1 ciasto (ok. 1400 g)",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeIngredient": [
+    "320 g mąki pszennej tortowej",
+    "kostka masła - 200 g",
+    "5 średnich jajek",
+    "170 g cukru",
+    "2 łyżeczki proszku do pieczenia",
+    "łyżka kakao + 2 łyżki wody",
+    "800 g wiśni"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Zacznij nagrzewać piekarnik do 180°C z opcją pieczenia góra/dół."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Do misy miksera wbij pięć średniej wielkości jajek i wsyp około 3/4 szklanki cukru (ok. 170 g). Ubijaj mikserem na wysokich obrotach przez kilka minut, aż masa będzie puszysta i jasna, a cukier całkowicie się rozpuści."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roztop 200 g masła w mikrofalówce, rondelku na minimalnym ogniu lub w kąpieli wodnej. Przestudź je, aby nie było gorące. Możesz też użyć roztopionego oleju kokosowego."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Do masy jajecznej wlej cienką strużką masło lub olej w tej samej ilości. Cały czas ubijaj mikserem na wysokich obrotach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyłącz mikser i dodaj mieszankę sypkich składników (2 szklanki mąki pszennej tortowej typ 450 – ok. 320 g oraz proszek do pieczenia). Delikatnie wymieszaj szpatułką lub drewnianą łyżką."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Część ciasta przełóż do formy wysmarowanej resztką masła i obsypanej bułką tartą."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Do pozostałego ciasta w misce dodaj 1 łyżkę kakao i 2 łyżki wody, wymieszaj szpatułką i wyłóż na jasne ciasto w formie. Możesz lekko zamieszać patyczkiem do szaszłyków."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyłóż wydrylowane wiśnie na wierzch ciasta. Jeśli zebrał się sok, możesz wylać go razem z owocami – ciasto nadal dobrze wyrośnie."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Umieść formę z ciastem na środkowej półce nagrzanego piekarnika (180°C, opcja góra/dół). Piecz około 45 min. Po 40 minutach sprawdź patyczkiem – jeśli jest suchy po wyjęciu, ciasto jest gotowe."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Po upieczeniu lekko uchyl drzwi piekarnika. Po 10 minutach otwórz je do połowy i wyjmij ciasto. Uwolnij z foremki i przełóż na kratkę do przestudzenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Po przestudzeniu oprósz ciasto cukrem pudrem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ciasto czekoladowe z wiśniami jest puszyste, wilgotne, długo zachowuje świeżość i najlepiej smakuje z zimnym mlekiem lub kubkiem kawy."
+    },
+    {
+      "@type": "HowToSection",
+      "name": "UWAGI",
+      "itemListElement": [
+        {
+          "@type": "HowToTip",
+          "text": "Wiśnie ważone były przed drylowaniem. Jajka i masło koniecznie wyjmij z lodówki, by osiągnęły temperaturę pomieszczenia. Zanim zaczniesz szykować ciasto z wisniami polecam najpierw przeczytać cały przepis, by przygotować się odpowiednio wcześniej do kolejnych etapów w przepisie. Od razu zaznaczę, że do formy szerokiej można śmiało użyć więcej owoców. Cisto nie będzie super wysokie, ale wiśnie można rozłożyć na większej powierzchni. Dlatego też zdecydowałam się na formę dość dużą jak na podaną ilość składników na ciasto. Jeśli zatem użyjesz mniejszej formy, by uzyskać wysokie ciasto, to daj nawet o 300 gramów mniej wiśni. Na formę o wymiarach 24 x 24 cm wyłożyłam 800 gramów wiśni (ważone przed drylowaniem). Wiśnie umyj pod zimną, bieżącą wodą i usuń pestki. Do ciast zawsze wyjmuję pestki ręcznie. Nie jest to aż tak dużo pracy a wolę mieć pewność, że żadna pestka nie zostanie upieczona"
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "100 g",
+    "calories": "260 kcal",
+    "fatContent": "12.5 g",
+    "saturatedFatContent": "7.2 g",
+    "carbohydrateContent": "32.9 g",
+    "sugarContent": "15.1 g",
+    "proteinContent": "5 g",
+    "fiberContent": "1.5 g",
+    "sodiumContent": "90 mg"
+  },
+  "isBasedOn": "https://aniagotuje.pl/przepis/ciasto-z-wisniami",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ania gotuje"
+  }
+}

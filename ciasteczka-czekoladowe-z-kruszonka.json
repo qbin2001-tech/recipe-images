@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasteczka czekoladowe z kruszonką",
+  "description": "Czekoladowe, miękkie w środku i chrupiące na zewnątrz ciasteczka o popękanej powierzchni.",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasteczka-czekoladowe-z-kruszonka.jpg"
+  ],
+  "datePublished": "2025-11-24",
+  "prepTime": "PT1H5M",
+  "cookTime": "PT12M",
+  "totalTime": "PT1H35M",
+  "recipeYield": "22 ciasteczka",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeCuisine": "Amerykańska",
+  "recipeIngredient": [
+    "1 filiżanka (142 g) mąki pszennej",
+    "1/2 filiżanki (43 g) niesłodzonego kakao",
+    "1 łyżeczka proszku do pieczenia",
+    "1/4 łyżeczki sody oczyszczonej",
+    "1/2 łyżeczki soli",
+    "1 1/2 filiżanki (298 g) brązowego cukru",
+    "3 duże jajka",
+    "4 łyżeczki kawy instant espresso (opcjonalnie)",
+    "1 łyżeczka ekstraktu waniliowego",
+    "113 g niesłodzonej czekolady, posiekanej",
+    "4 łyżki masła niesolonego",
+    "1/2 filiżanki (99 g) cukru",
+    "1/2 filiżanki (57 g) cukru pudru"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Ustaw ruszt piekarnika na środkowej półce i nagrzej piekarnik do 165°C. Wyłóż 2 blachy papierem do pieczenia. W misce wymieszaj mąkę, kakao, proszek do pieczenia, sodę oczyszczoną i sól. Odstaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W dużej misce wymieszaj brązowy cukier, jajka, espresso (jeśli używasz) i wanilię. Odstaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W misce połącz posiekaną czekoladę i masło, następnie podgrzewaj w mikrofalówce na 50% mocy 2–3 minuty, mieszając aż do rozpuszczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dodaj rozpuszczoną czekoladę do mieszanki jajecznej i wymieszaj."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dodaj składniki suche i wymieszaj tylko do połączenia. Odstaw ciasto na 10 min. w temperaturze pokojowej."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Umieść cukier i cukier puder w dwóch płytkich naczyniach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Porcjami po 2 łyżki ciasta lub za pomocą gałkownicy nr 30 formuj kulki. Obtocz najpierw w cukrze, potem dokładnie w cukrze pudrze. Układaj na blaszkach, po 11 sztuk na każdej."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Piecz pojedynczo przez około 12 minut, obracając blachę w połowie, aż ciasteczka popękają, urosną i zaczną się ścinać na brzegach, ale w środku nadal będą miękkie. Ostudź całkowicie przed podaniem."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 ciasteczko",
+    "calories": "155 kcal",
+    "fatContent": "5.5 g",
+    "saturatedFatContent": "3.1 g",
+    "carbohydrateContent": "24 g",
+    "sugarContent": "19.4 g",
+    "proteinContent": "3 g",
+    "fiberContent": "2 g",
+    "sodiumContent": "100 mg",
+    "cholesterolContent": "24 mg"
+  },
+  "isBasedOn": "https://www.americastestkitchen.com/recipes/8125-chocolate-crinkle-cookies",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Americastestkitchen.com"
+  }
+}

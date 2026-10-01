@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Skubaniec Izy",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/skubaniec-izy.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT30M",
+  "cookTime": "PT40M",
+  "totalTime": "PT1H10M",
+  "recipeYield": "20 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeCuisine": "Polska",
+  "recipeIngredient": [
+    "**CIASTO**",
+    "0,5 kg mąki",
+    "5 żółtek",
+    "25 dkg masła + 2 łyżki smalcu (lub 30dkg masła)",
+    "3/4 szklanki cukru",
+    "1,5 łyżeczki proszku do pieczenia",
+    "2 łyżki kakao",
+    "**PIANA**",
+    "5 białek",
+    "1/4 szklanki cukru",
+    "**WSAD**",
+    "słoik powideł (jakie lubimy, polecam powidła różane)",
+    "bakalie - świeże daktyle, suszone figi, płatki migdałów"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Bakalie pociąć na małe kawałki."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zagnieść ciasto ze składników aż zrobi się gładkie."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyrobione ciasto podzielić na części - 2/3 ciasta, 1/6 ciasta i 1/6 ciasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Jedną małą część połączyć z kakao i ugniatać, aż uzyska jednolitą barwę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zawinąć obie małe części (białą i kakaową) w folię spożywczą i włożyć na 30 min. do zamrażalnika, aby stwardniały."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blachę wysmarowaną masłem wyłożyć pozostałą większą częścią ciasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Na cieście rozsmarowujemy powidła i posypujemy bakaliami."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzewamy piekarnik do 180° C z termoobiegiem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjmujemy z zamrażarki ciasto kakaowe i ścieramy na tarce z dużymi oczkami na powidła z bakaliami."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ubijamy pianę z białek i cukru i wykładamy na ciasto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjmujemy z zamrażarki ciasto białe i ścieramy na tarce z dużymi oczkami na pianę zostawiając wystające placki piany."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pieczemy w 180 stopniach przez 40 min."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "320 kcal",
+    "fatContent": "14.5 g",
+    "saturatedFatContent": "7.6 g",
+    "carbohydrateContent": "43.3 g",
+    "sugarContent": "20.5 g",
+    "proteinContent": "4.9 g",
+    "fiberContent": "1.3 g",
+    "sodiumContent": "57 mg"
+  }
+}

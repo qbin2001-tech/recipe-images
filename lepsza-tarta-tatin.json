@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lepsza tarta Tatin",
+  "description": "Klasyczna francuska tarta Tatin z karmelizowanymi jabłkami, przykrytymi wyjątkowo kruchym i listkującym ciastem na bazie masła oraz serka śmietankowego.",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/lepsza-tarta-tatin.jpg"
+  ],
+  "datePublished": "2026-08-25",
+  "prepTime": "PT1H30M",
+  "cookTime": "PT35M",
+  "totalTime": "PT2H5M",
+  "recipeYield": "8 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie",
+    "Desery"
+  ],
+  "recipeCuisine": "Francuska",
+  "recipeIngredient": [
+    "**CIASTO**",
+    "200 g mąki pszennej",
+    "1 łyżeczka cukru",
+    "200 g zimnego masła",
+    "120 g serka śmietankowego (typu Philadelphia, Twój Smak lub Łaciaty), w temperaturze pokojowej",
+    "1 łyżka octu jabłkowego",
+    "**NADZIENIE**",
+    "200 g cukru",
+    "3 łyżki masła",
+    "60 ml ciemnego rumu",
+    "½ łyżeczki soli morskiej",
+    "1,3 kg jabłek odmiany ligol (7–8 szt.), obranych, pozbawionych gniazd nasiennych i przekrojonych na połówki"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Ciasto",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "W misie malaksera lub miksera połącz mąkę i cukier. Dodaj zimne masło, serek podzielony na kawałki oraz ocet jabłkowy. Miksuj na średnich obrotach do uzyskania jednolitego ciasta. Uformuj dysk, owiń folią spożywczą i schładzaj w lodówce przez 30–50 min."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Nadzienie",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Na dużą żaroodporną patelnię o średnicy 26 cm wsyp połowę cukru (100 g). Podgrzewaj na średnim ogniu, aż cukier sam się skarmelizuje. Nie mieszaj, dopóki cały cukier się nie rozpuści. Następnie delikatnie wymieszaj drewnianą łyżką i gotuj około 3 min., aż karmel będzie złocistobrązowy."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dodaj pozostały cukier i mieszaj do całkowitego rozpuszczenia. Gotuj około 2 min., aż karmel uzyska bursztynowy kolor. Dodaj masło, wymieszaj, następnie wlej rum, dodaj sól i ponownie wymieszaj."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ułóż połowę jabłek na patelni rozcięciem do dołu. Gotuj pod przykryciem na umiarkowanie małym ogniu przez 2–3 min. z każdej strony, aż lekko zmiękną. Przełóż na talerz i powtórz z pozostałymi jabłkami. Zdejmij patelnię z ognia."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ponownie ułóż wszystkie jabłka na patelni, tym razem rozcięciem do góry. Odstaw do całkowitego wystudzenia razem z karmelem."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rozgrzej piekarnik do 220°C (góra-dół). Rozwałkuj schłodzone ciasto na okrąg o średnicy około 30 cm. Przykryj nim jabłka, a brzegi podwiń pod owoce za pomocą łyżki. Schładzaj w lodówce przez 10–15 min."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Piecz około 25 min., aż ciasto mocno się zarumieni. Po upieczeniu pozostaw tartę do przestudzenia na 30–40 min. Jeśli karmel jest nadal zbyt płynny, zlej go do małego garnka i zredukuj do konsystencji lepkiego syropu."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Odwróć tartę na duży talerz. Posmaruj wierzch zredukowanym karmelem. Podawaj najlepiej z lodami waniliowymi."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "UWAGI",
+      "itemListElement": [
+        {
+          "@type": "HowToTip",
+          "text": "Alkohol można zastąpić brandy, whisky lub likierem Cointreau albo całkowicie go pominąć."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "582 kcal",
+    "fatContent": "28.8 g",
+    "saturatedFatContent": "17.4 g",
+    "carbohydrateContent": "79.2 g",
+    "sugarContent": "52.6 g",
+    "proteinContent": "4.2 g",
+    "fiberContent": "4.4 g",
+    "sodiumContent": "161 mg"
+  },
+  "isBasedOn": "https://www.rozkoszny.pl/lepsza-tarta-tatin/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rozkoszny"
+  }
+}

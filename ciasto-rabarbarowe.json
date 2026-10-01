@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasto rabarbarowe",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasto-rabarbarowe.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT25M",
+  "cookTime": "PT45M",
+  "totalTime": "PT1H10M",
+  "recipeYield": "1 tortownica 28 cm (ok. 1300 g)",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeIngredient": [
+    "320 g mąki pszennej tortowej",
+    "700 g łodyg rabarbaru - około 6-7 sztuk",
+    "5 średniej wielkości jajek - łącznie do 250 g po rozbiciu",
+    "100 ml oleju roślinnego",
+    "100 g kremowego jogurtu naturalnego",
+    "130 g cukru drobnego",
+    "1 saszetka cukru wanilinowego (16 g)",
+    "2 płaskie łyżeczki proszku do pieczenia",
+    "cukier puder lub lukier do dekoracji po upieczeniu"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Przygotowanie ciasta",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Jogurt i jajka koniecznie wyjmij wcześniej z lodówki, by osiągnęły temperaturę pomieszczenia."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Możesz już zacząć nagrzewać piekarnik do 180°C, środkowa półka z opcją pieczenia góra/dół. Z termoobiegiem ustaw 170°C."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Do osobnej miski przesiej razem dwie łyżeczki proszku do pieczenia i dwie szklanki mąki pszennej tortowej (320 g). Możesz też mąkę z proszkiem wymieszać dokładnie przy pomocy rózgi kuchennej."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Do średniej wielkości szklanego lub metalowego naczynia wsyp niecałe pół szklanki drobnego cukru (ok. 130 g) lub tyle samo cukru pudru (około 8 pełnych łyżek). Dodaj saszetkę cukru wanilinowego. Wbij pięć średniej wielkości lub większych jajek. Cukier z jajkami ubij mikserem na wysokich obrotach przez kilka minut, aż masa stanie się puszysta i jasna (ok. 5–10 minut)."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Zmniejsz obroty miksera do średnich. Do puchu jajecznego wlewaj powoli 100 ml oleju roślinnego. Po chwili wyłącz mikser i dodaj 100 g kremowego jogurtu naturalnego (ok. 4 łyżki)."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Do miski wsyp mieszankę sypkich składników (mąka i proszek do pieczenia). Całość wymieszaj powoli, ale dokładnie szpatułką lub drewnianą łyżką. Osoby wprawione mogą użyć miksera na najniższych obrotach (miksuj krótko, by nie przebić pęcherzyków powietrza). Ciasto nie musi być idealnie gładkie."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Przygotuj tortownicę o średnicy 26 cm lub inną formę o podobnych wymiarach. Dno i boki formy wyłóż papierem do pieczenia (ranty od środka wysmaruj odrobiną masła, by pergamin dobrze trzymał się wnętrza formy). Gotowe ciasto przelej do formy i wyrównaj powierzchnię."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Porada. Formę możesz też od wewnątrz wysmarować odrobiną oleju lub masłem i obsypać bułką tartą."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Umyj dokładnie rabarbar i osusz łodygi. Odetnij zgrubiałą i wygiętą część łodygi przy ziemi oraz część łączącą łodygę z zielonym baldachimem. Łodyg nie obieraj. Każdą łodygę pokrój na plasterki nie grubsze niż 1 cm (ok. 550 g). Rozłóż kawałki rabarbaru po całej powierzchni ciasta."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ciasto rabarbarowe umieść na środkowej półce w piekarniku nagrzanym do 180°C (opcja góra/dół). Piecz około 45 min. Po 40 minutach sprawdź, czy ciasto jest upieczone, wbijając w środek drewniany patyczek — jeśli suchy, ciasto jest gotowe."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Po upieczeniu lekko uchyl drzwi piekarnika, blokując je rękawicą kuchenną, by zrobić małą szparkę. Po 5 minutach otwórz drzwi do połowy i wyjmij ciasto z pieca. Przełóż na kratkę do przestudzenia."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Przestudzone ciasto oprósz grubą warstwą cukru pudru lub polej lukrem cytrynowym."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Przygotowanie lukru",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Do miseczki wlej 3 łyżki soku z cytryny, z pomarańczy lub zwykłej wody."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dodaj 10 łyżek cukru pudru."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Po dodaniu ośmiu łyżek cukru rozetrzyj całość i sprawdź konsystencję lukru."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Całość rozcieraj, aż lukier zrobi się idealnie gładki."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "PRZECHOWYWANIE",
+      "itemListElement": [
+        {
+          "@type": "HowToTip",
+          "text": "Upieczone i przestudzone ciasto rabarbarowe zawiń luźno w papier śniadaniowy i trzymaj w torbie spożywczej w suchym i chłodnym pomieszczeniu. Świeżość zachowa przynajmniej przez dwa dni. Jeśli planujesz trzymać ciasto dłużej, to przechowuj je w lodówce pod kloszem."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "100 g",
+    "calories": "205 kcal",
+    "fatContent": "7.6 g",
+    "saturatedFatContent": "1 g",
+    "carbohydrateContent": "29.9 g",
+    "sugarContent": "13.5 g",
+    "proteinContent": "4.5 g",
+    "fiberContent": "1.2 g",
+    "sodiumContent": "86 mg"
+  },
+  "isBasedOn": "https://aniagotuje.pl/przepis/ciasto-rabarbarowe",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ania Gotuje"
+  }
+}

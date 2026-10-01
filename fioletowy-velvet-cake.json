@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fioletowy velvet cake",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/fioletowy-velvet-cake.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT20M",
+  "cookTime": "PT30M",
+  "totalTime": "PT50M",
+  "recipeYield": "12 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeCuisine": "Amerykańska",
+  "recipeIngredient": [
+    "**CIASTO**",
+    "2 1/2 filiżanki mąki uniwersalnej (592,5 ml)",
+    "2 filiżanki cukru granulowanego (474 ml)",
+    "1 filiżanka maślanki (237 ml)",
+    "1 filiżanka oleju roślinnego (237 ml)",
+    "3 duże jajka",
+    "2 łyżki kakao",
+    "1 łyżeczka sody oczyszczonej",
+    "1 łyżeczka proszku do pieczenia",
+    "1 łyżeczka soli",
+    "1 łyżeczka ekstraktu waniliowego",
+    "1 łyżeczka białego octu",
+    "1-2 łyżeczki fioletowego barwnika spożywczego",
+    "**KREM Z SERKA**",
+    "16 oz serka kremowego, zmiękczonego (454 g)",
+    "1/2 filiżanki niesolonego masła, zmiękczonego (118,5 ml)",
+    "4 filiżanki cukru pudru (948 ml)",
+    "1 łyżeczka ekstraktu waniliowego"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzej piekarnik do 175°C. Nasmaruj i oprósz mąką dwie okrągłe formy do ciasta o średnicy 23 cm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W dużej misce przesiej razem mąkę, kakao, sodę oczyszczoną, proszek do pieczenia i sól."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W innej misce połącz cukier, olej roślinny i jajka. Dobrze wymieszaj, a następnie dodaj maślankę, ekstrakt waniliowy i biały ocet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stopniowo dodawaj suche składniki do mokrych, mieszając tylko do połączenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dodawaj fioletowy barwnik spożywczy po trochu, aż osiągniesz pożądany odcień."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Podziel ciasto równomiernie pomiędzy przygotowane formy. Piecz przez 25-30 minut, lub do momentu, gdy wykałaczka włożona w środek ciasta wyjdzie czysta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pozwól ciastom ostygnąć w formach przez 10 minut, następnie przenieś je na kratkę do całkowitego ostygnięcia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Aby przygotować krem, ubij serek kremowy i masło na gładką masę. Stopniowo dodawaj cukier puder i ekstrakt waniliowy, kontynuując ubijanie, aż masa będzie kremowa i dobrze połączona."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gdy ciasta będą całkowicie zimne, rozsmaruj warstwę kremu na jednym cieście. Umieść drugie ciasto na wierzchu i pokryj cały tort pozostałym kremem."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "450 kcal",
+    "fatContent": "23.8 g",
+    "saturatedFatContent": "8.6 g",
+    "carbohydrateContent": "56.5 g",
+    "sugarContent": "44.5 g",
+    "proteinContent": "4.4 g",
+    "fiberContent": "0.6 g",
+    "sodiumContent": "296 mg"
+  }
+}

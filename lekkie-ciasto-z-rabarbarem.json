@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lekkie ciasto z rabarbarem",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/lekkie-ciasto-z-rabarbarem.jpg"
+  ],
+  "datePublished": "2025-05-19",
+  "prepTime": "PT30M",
+  "cookTime": "PT50M",
+  "totalTime": "PT1H30M",
+  "recipeYield": "24 porcje",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeIngredient": [
+    "**CIASTO Z RABARBAREM**",
+    "300 g mąki pszennej",
+    "1 łyżeczka Proszku do pieczenia Dr. Oetker",
+    "6 jajek",
+    "180 g drobnego cukru do wypieków",
+    "1 Cukier z Wanilią Bourbon Dr. Oetkera",
+    "150 ml oleju",
+    "4 łodygi rabarbaru",
+    "**DO DEKORACJI CIASTA**",
+    "cukier puder do oprószenia"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Nagrzej piekarnik na 170°C."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Formę o wymiarach 24 x 37 cm wyłóż papierem do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rabarbar umyj, obierz ze skórki i pokrój na półcentymetrowe kawałki."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mąkę przesiej z proszkiem do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Białka oddziel od żółtek i ubij na sztywną pianę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pod koniec ubijania białek stopniowo dosypuj cukier i cukier wanilinowy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Następnie zmniejsz obroty miksera i cały czas ubijając, dodawaj żółtka, a później cienką strużką wlej olej."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Kiedy powstanie jednolita masa, delikatnie dodaj do niej przesianą mąkę z proszkiem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ciasto wyłóż równomiernie w formie i posyp je z wierzchu pokrojonym rabarbarem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ciasto wstaw do nagrzanego piekarnika i piecz około 50 minut, do suchego patyczka."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Następnie pozostaw ciasto do wystudzenia i oprósz cukrem pudrem."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "154 kcal",
+    "fatContent": "6.9 g",
+    "saturatedFatContent": "0.1 g",
+    "carbohydrateContent": "17.3 g",
+    "sugarContent": "9.6 g",
+    "proteinContent": "2.8 g",
+    "fiberContent": "1.2 g",
+    "sodiumContent": "0 mg"
+  },
+  "isBasedOn": "https://wszystkiegoslodkiego.pl/przepisy/babki-i-ciasta-ucierane/lekkie-ciasto-z-rabarbarem",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wszystkiegoslodkiego.pl"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Placek z tartym jabłkiem",
+  "description": "Szybki, pieczony placek śniadaniowy z tartym jabłkiem przygotowany w air fryerze.",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/placek-z-tartym-jablkiem.jpg"
+  ],
+  "datePublished": "2025-12-26",
+  "prepTime": "PT10M",
+  "cookTime": "PT10M",
+  "totalTime": "PT20M",
+  "recipeYield": "1 porcja",
+  "recipeCategory": [
+    "Air-fryer",
+    "Ciasta i wypieki słodkie",
+    "Śniadania"
+  ],
+  "recipeIngredient": [
+    "1 jajko",
+    "około 10 łyżek mleka",
+    "5 łyżek mąki pszennej",
+    "1/2 łyżeczki proszku do pieczenia",
+    "szczypta cynamonu",
+    "szczypta cukru wanilinowego",
+    "1 jabłko (tarte na grubych oczkach)",
+    "odrobina masła lub oleju do natłuszczenia foremki",
+    "cukier puder do posypania (opcjonalnie)",
+    "skyr (opcjonalnie)",
+    "wiórki gorzkiej czekolady (opcjonalnie)",
+    "posiekane orzechy (opcjonalnie)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "W misce wymieszaj jajko, mleko, mąkę, proszek do pieczenia, cynamon i cukier wanilinowy na gładką masę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dodaj starte jabłko i delikatnie wymieszaj."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Natłuść lekko silikonową foremkę lub papier do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przelej masę do foremki i wyrównaj powierzchnię."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Piecz w 200°C przez 10 minut w air fryerze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Podawaj z cukrem pudrem, skyrem, wiórkami gorzkiej czekolady i orzechami, jeśli lubisz."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "265 kcal",
+    "fatContent": "6 g",
+    "saturatedFatContent": "2.2 g",
+    "carbohydrateContent": "42 g",
+    "sugarContent": "15 g",
+    "proteinContent": "10 g",
+    "fiberContent": "3 g",
+    "sodiumContent": "79 mg"
+  }
+}

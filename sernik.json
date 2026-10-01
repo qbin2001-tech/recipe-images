@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sernik",
+  "description": "W części krajów śródziemnomorskich serniki są bardzo lubiane. Ten bezczelnie pyszny deser jest niezwykle łatwo przygotować, a prezentuje się imponująco.",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/sernik.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Oliver"
+  },
+  "datePublished": "2025-05-20",
+  "prepTime": "PT10M",
+  "cookTime": "PT24M",
+  "totalTime": "PT5H",
+  "recipeYield": "12 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie",
+    "Desery",
+    "5 Składników po Śródziemnomorsku"
+  ],
+  "recipeIngredient": [
+    "300 g cukru pudru i trochę do posypania",
+    "1120 g twarogu sernikowego",
+    "5 łyżeczek pasty z wanilii",
+    "5 dużych jajek",
+    "70 g mąki pszennej"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzej piekarnik do 220°C."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zagotuj wodę w czajniku."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyściel dno tortownicy o średnicy 23 cm okrągłym kawałkiem papieru do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lekko natłuść ścianki tortownicy oliwą i posyp odrobiną cukru pudru."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przesiej 300 g cukru do dużej miski, dodaj twaróg oraz pastę waniliową i ubij na gładką masę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wciąż ubijając, po kolei dodaj jajka i przesianą mąkę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przelej masę do tortownicy i owiń folią aluminiową jej dolną część, aby ją uszczelnić."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Postaw tortownicę na głębokiej blasze do pieczenia i ostrożnie napełnij ją wrzątkiem z czajnika do połowy wysokości."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Piecz sernik na górnej półce piekarnika około 20 minut, aż wierzch lekko się przyrumieni, a masa w środku będzie niemal ścięta, lecz nadal lekko drżąca."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjmij blachę z piekarnika i zostaw sernik w wodzie na 15 minut."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjmij tortownicę z wody i poczekaj, aż sernik całkowicie ostygnie."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przykryj sernik i schładzaj w lodówce co najmniej 4 godziny – dopiero wtedy można go kroić."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Podawaj z sezonowymi owocami."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "284 kcal",
+    "fatContent": "6.4 g",
+    "saturatedFatContent": "3.5 g",
+    "carbohydrateContent": "34 g",
+    "sugarContent": "29.5 g",
+    "proteinContent": "20.3 g",
+    "fiberContent": "0.2 g",
+    "sodiumContent": "70 mg"
+  }
+}

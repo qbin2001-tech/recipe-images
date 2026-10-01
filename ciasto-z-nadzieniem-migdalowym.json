@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasto z nadzieniem migdałowym",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasto-z-nadzieniem-migdalowym.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Oliver"
+  },
+  "datePublished": "2025-05-20",
+  "prepTime": "PT15M",
+  "cookTime": "PT13M",
+  "totalTime": "PT28M",
+  "recipeYield": "6 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie",
+    "5 Składników"
+  ],
+  "recipeCuisine": "Francuska",
+  "recipeIngredient": [
+    "100 g obranych migdałów",
+    "1 łyżka śmietany 36% i trochę do podania",
+    "75 g cukru pudru i trochę do oprószenia ciasta",
+    "2 duże jajka",
+    "375 g zimnego ciasta francuskiego na maśle (w bloku)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzej piekarnik do 220°C. Wyściel blachę papierem do pieczenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W malakserze zmiksuj migdały na drobny proszek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Do włączonego malaksera dodaj śmietanę, cukier puder, wbij 1 jajko i wsyp szczyptę soli morskiej. Miksuj dalej do połączenia składników, zeskrobując masę ze ścianek w razie potrzeby."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Podziel ciasto na pół, uformuj dwa koła, oprósz je cukrem pudrem, aby się nie kleiły, i rozwałkuj pomiędzy dwiema warstwami papieru do pieczenia na grubość nieco mniej niż 1,5 cm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Połóż jedno koło na przygotowanej blasze. Posmaruj je masą migdałową, pozostawiając wolny 2-centymetrowy brzeg."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Na wierzchu połóż drugi placek i delikatnie dociśnij. Szybko ściśnij brzegi ciasta widelcem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Posmaruj ciasto rozbełtanym jajkiem i posyp cukrem pudrem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zrób płytki dołek palcem na środku ciasta, a następnie ostrym nożem bardzo delikatnie ponacinaj je od środka na zewnątrz."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Piecz ciasto na dolnej półce piekarnika 12–15 minut, aż ładnie wyrośnie i się przyrumieni."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gotowe ciasto lekko oprósz cukrem pudrem i podawaj z odrobiną śmietany."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "555 kcal",
+    "fatContent": "36.5 g",
+    "saturatedFatContent": "12.3 g",
+    "carbohydrateContent": "47.8 g",
+    "sugarContent": "17.9 g",
+    "proteinContent": "10.3 g",
+    "fiberContent": "3.3 g",
+    "sodiumContent": "341 mg"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasto pomarańczowe z polenty",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasto-pomaranczowe-z-polenty.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Oliver"
+  },
+  "datePublished": "2025-05-20",
+  "prepTime": "PT10M",
+  "cookTime": "PT50M",
+  "totalTime": "PT1H",
+  "recipeYield": "8–10 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie",
+    "5 Składników"
+  ],
+  "recipeIngredient": [
+    "10 pomarańczy zwykłych lub czerwonych",
+    "250 g płynnego miodu",
+    "3 duże jajka",
+    "200 g mielonych migdałów",
+    "100 g drobnej polenty"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rozgrzej piekarnik do 160°C."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Posmaruj tortownicę o średnicy 20 cm oliwą, wyściel jej dno papierem do pieczenia i też posmaruj go oliwą."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyciśnij sok z 3 pomarańczy (ok. 100 ml) do garnka, dodaj 100 ml miodu i gotuj na wolnym ogniu, aż powstanie syrop, po czym zdejmij garnek z palnika."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "W czasie gotowania syropu ubijaj na wolnych obrotach w mikserze stojącym 200 ml oliwy ze 150 g miodu przez 2 minuty, żeby się połączyły."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dodaj jajka i ubijaj jeszcze 2 minuty, a w tym czasie drobno zetrzyj skórkę z 3 pomarańczy i dodaj ją do jajek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyłącz mikser i delikatnie wmieszaj do masy migdały, polentę oraz sok z 1 lub 2 pomarańczy (ok. 50 ml)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wlej ciasto do przygotowanej tortownicy i piecz 40-50 minut, aż przyrumieni się z wierzchu i upiecze w środku."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zostaw je w formie na 10 minut, żeby przestygło, a przed wyjęciem ostrożnie odkrój od brzegów formy płaskim nożem — uważaj, bo ciasto jest delikatne."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przed podaniem obierz pozostałe pomarańcze, pokrój je w plasterki i ułóż wokół ciasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Polej wszystko błyszczącym syropem i smacznego!"
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "504 kcal",
+    "fatContent": "33.6 g",
+    "saturatedFatContent": "4.3 g",
+    "carbohydrateContent": "47.6 g",
+    "sugarContent": "32.3 g",
+    "proteinContent": "8.8 g",
+    "fiberContent": "5.5 g",
+    "sodiumContent": "28 mg"
+  }
+}

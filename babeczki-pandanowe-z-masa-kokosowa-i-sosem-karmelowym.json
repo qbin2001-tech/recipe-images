@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Babeczki pandanowe z masą kokosową i sosem karmelowym",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/babeczki-pandanowe-z-masa-kokosowa-i-sosem-karmelowym.jpg"
+  ],
+  "datePublished": "2026-09-05",
+  "prepTime": "PT25M",
+  "cookTime": "PT25M",
+  "totalTime": "PT50M",
+  "recipeYield": "9 babeczek",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeCuisine": "Azjatycka",
+  "recipeIngredient": [
+    "**CIASTO**",
+    "100 g mąki pszennej tortowej",
+    "70 g cukru",
+    "1/4 łyżeczki soli",
+    "łyżeczka proszku do pieczenia",
+    "50 ml oleju (np. z pestek winogron, albo dobry rzepakowy)",
+    "70 ml mleczka kokosowego",
+    "1 łyżeczka pasty pandanowej",
+    "2 białka",
+    "**WARSTWA KOKOSOWA**",
+    "50 g wiórków kokosowych",
+    "1 białko",
+    "1/8 łyżeczki soli",
+    "**SOS KARMELOWY**",
+    "2 łyżeczki wody",
+    "25 g cukru palmowego (ewentualnie trzcinowego)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Piekarnik rozgrzać do 180 st."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Do miski przesiać mąkę, dodać sol, proszek do pieczenia. Zrobić zagłębienie w środku i wlać olej, mleczko kokosowe oraz pastę pandanową. Wszystko dokładnie wymieszać. Osobno ubić białka na sztywno. Białka przełożyć do ciasta i ostrożnie wymieszać najlepiej drewnianą łyżką, tak żeby nie uciekły pęcherzyki powietrza."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Kokos wymieszać z solą i białkiem. Na dno foremek włożyć po porcji kokosu, wyrównać. Na to wlać porcje ciasta tak do 3/4 wysokości. Powinno wystarczyć na 9 babeczek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Babeczki włożyć do piekarnika i piec 20-25 minut."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wyjąć, odstawić do ostygnięcia. Gdy ostygną ostrożnie wyjąć na talerze. Posypać cukrem pudrem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zrobić sos. Do garnuszka wlać wodę, dodać cukier, podgrzewać cały czas mieszając aż cukier się rozpuści. Polać babeczki."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 babeczka",
+    "calories": "184 kcal",
+    "fatContent": "10.5 g",
+    "saturatedFatContent": "5 g",
+    "carbohydrateContent": "20.8 g",
+    "sugarContent": "11.1 g",
+    "proteinContent": "2.9 g",
+    "fiberContent": "1.2 g",
+    "sodiumContent": "171 mg"
+  },
+  "isBasedOn": "https://www.mojkulinarnypamietnik.pl/2013/03/zielono-mi-babeczki-pandanowe.html?m=1",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mojkulinarnypamietnik.pl"
+  }
+}

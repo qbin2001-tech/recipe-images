@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pierniki IKEA",
+  "description": "Cienkie, chrupiące pierniczki z przyprawami korzennymi na wielką porcję, idealne do wykrawania foremkami.",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/pierniki-ikea.jpg"
+  ],
+  "datePublished": "2025-12-26",
+  "prepTime": "PT30M",
+  "cookTime": "PT15M",
+  "totalTime": "P1DT45M",
+  "recipeYield": "500 pierników",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeCuisine": "Szwedzka",
+  "recipeIngredient": [
+    "300 g miodu",
+    "400 g cukru",
+    "350 g masła lub margaryny",
+    "300 g śmietanki kremówki",
+    "1.5 kg mąki pszennej",
+    "1 łyżka proszku do pieczenia",
+    "1.5 łyżki suszonego imbiru",
+    "1.5 łyżki mielonego cynamonu",
+    "1 łyżka mielonych goździków"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "W garnku wymieszaj masło, miód, cukier i przyprawy. Podgrzej lekko, aby składniki się rozpuściły, a następnie odstaw do przestudzenia."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ubij śmietankę i stopniowo wmieszaj ją do masy w garnku."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rozpuść proszek do pieczenia w niewielkiej ilości wody i dodaj do ciasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Przelej masę do miski i partiami dodawaj mąkę, mieszając drewnianą łopatką do uzyskania zwartego ciasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zagnieć rękami w kulę, owiń folią i włóż do lodówki na co najmniej dobę."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Następnego dnia odkrawaj niewielkie porcje ciasta, zagnieć chwilę w dłoniach i cienko rozwałkuj."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wykrawaj foremkami dowolne kształty i układaj na blasze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Piecz w 175°C przez 10–15 minut, aż się zarumienią. Uważaj, aby ich nie przypalić."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 piernik",
+    "calories": "23 kcal",
+    "fatContent": "0.8 g",
+    "saturatedFatContent": "0.3 g",
+    "carbohydrateContent": "3.6 g",
+    "sugarContent": "1.4 g",
+    "proteinContent": "0.3 g",
+    "fiberContent": "0.1 g",
+    "sodiumContent": "0 mg"
+  }
+}

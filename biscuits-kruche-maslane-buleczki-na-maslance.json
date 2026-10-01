@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Biscuits – kruche maślane bułeczki na maślance",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/biscuits-kruche-maslane-buleczki-na-maslance.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT30M",
+  "cookTime": "PT50M",
+  "totalTime": "PT1H20M",
+  "recipeYield": "8 bułeczek",
+  "recipeCategory": [
+    "Pieczywo wytrawne"
+  ],
+  "recipeCuisine": "Amerykańska",
+  "recipeIngredient": [
+    "390 g mąki pszennej",
+    "3 łyżki cukru",
+    "1 łyżka proszku do pieczenia",
+    "1/3 łyżeczki sody",
+    "1/3 łyżeczki soli",
+    "250 g masła, bardzo zimnego",
+    "240 ml maślanki"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wymieszaj mąkę z cukrem, proszkiem do pieczenia sodą i solą. Masło pokrój na 1 centymetrowe kawałki. Wmieszaj do suchych składników. Połącz za pomocą malaksera lub ręcznie (ale wtedy najlepiej wszystkie składniki wraz z miską mieć dobrze schłodzone). Połączona mikstura powinna mieć konsystencję piasku z grudkami wielkości groszku."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wlej maślankę, mieszając ciasto. Połącz dokładnie, a następnie wyłóż na stolnicę. Rozwałkuj na kwadrat o grubości 2 cm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ciasto pokrój na 4 równe kwadraty. Ułóż je na sobie, budując wieżę. Oprósz lekko mąką. Spłaszcz za pomocą wałka. Rozwałkuj ponownie na grubość 2 - 3 cm, tym razem na prostokąt. Wytnij 8 kwadratów. Przełóż na oprószoną mąką deskę i wstaw do lodówki. Chłódź min. 30 minut, aż ciasto będzie bardzo zwarte. Rozgrzej piekarnik do 220 stopni Celsjusza."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bułeczki przełóż na blachę do pieczenia, posmaruj odrobiną maślanki i posyp z wierzchu cukrem, jeśli masz ochotę. Wstaw do piekarnika, natychmiast zmniejsz temperaturę do 200 stopni Celsjusza. Piecz 20 - 25 minut, aż bułeczki będą pięknie rozwarstwione i zarumienione. Podawaj jeszcze ciepłe. Obowiązkowo z masłem."
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 bułeczka",
+    "calories": "320 kcal",
+    "fatContent": "19.3 g",
+    "saturatedFatContent": "12 g",
+    "carbohydrateContent": "32.3 g",
+    "sugarContent": "4.7 g",
+    "proteinContent": "4.6 g",
+    "fiberContent": "1 g",
+    "sodiumContent": "251 mg"
+  },
+  "isBasedOn": "https://www.rozkoszny.pl/biscuits-kruche-maslane-buleczki-na-maslance/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rozkoszny"
+  }
+}

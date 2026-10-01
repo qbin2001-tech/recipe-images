@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ciasto z musem z mango i malinami",
+  "image": [
+    "https://qbin2001-tech.github.io/recipe-images/ciasto-z-musem-z-mango-i-malinami.jpg"
+  ],
+  "datePublished": "2025-03-04",
+  "prepTime": "PT1H15M",
+  "cookTime": "PT20M",
+  "totalTime": "PT6H",
+  "recipeYield": "10 porcji",
+  "recipeCategory": [
+    "Ciasta i wypieki słodkie"
+  ],
+  "recipeIngredient": [
+    "**CIASTO PISTACJOWE**",
+    "2 jajka",
+    "70 g cukru",
+    "70 g prażonych pistacji, zmielonych",
+    "1 łyżka mąki pszennej",
+    "1 łyżka masła, roztopionego",
+    "**WARSTWA CHRUPIĄCA Z BIAŁEJ CZEKOLADY I PISTACJI**",
+    "60 g białej czekolady",
+    "1 łyżka śmietany kremówki",
+    "50 g prażonych pistacji, posiekanych",
+    "**MUS MALINOWY**",
+    "300 g świeżych lub mrożonych malin",
+    "50 g cukru",
+    "1 łyżka soku z cytryny",
+    "5 g żelatyny w proszku",
+    "2 łyżki zimnej wody",
+    "200 g śmietany kremówki (35% tłuszczu), schłodzonej",
+    "**MUS MANGO**",
+    "300 g puree z mango",
+    "50 g cukru",
+    "5 g żelatyny w proszku",
+    "2 łyżki zimnej wody",
+    "200 g śmietany kremówki (35% tłuszczu), schłodzonej",
+    "**GALARETKA MALINOWA**",
+    "120 g świeżych lub mrożonych malin",
+    "30 g cukru",
+    "2 g żelatyny w proszku",
+    "1 łyżka wody"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Przygotowanie ciasta pistacjowego",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Rozgrzej piekarnik do 180°C. Natłuść formę o średnicy 21 cm i wyłóż ją papierem do pieczenia."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "W dużej misce ubij jajka i cukier, aż masa będzie gęsta i trzykrotnie zwiększy objętość (około 10 minut)."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Delikatnie wmieszaj zmielone pistacje, mąkę i roztopione masło."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Wlej ciasto do przygotowanej formy i piecz przez 15-17 minut, aż będzie złociste, a wykałaczka wsadzona w środek wyjdzie czysta."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Studź ciasto w formie przez 5 minut, a następnie przenieś na kratkę do całkowitego ostygnięcia."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Przygotowanie sosu malinowego",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Umieść maliny, cukier i sok z cytryny w rondlu. Gotuj na średnim ogniu, aż zacznie wrzeć, około 5 min."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Zdejmij z ognia, przetrzyj przez sito, aby pozbyć się pestek, i pozostaw do ostygnięcia."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rozpuść żelatynę w 2 łyżkach zimnej wody i dodaj do ciepłego sosu malinowego. Mieszaj, aby połączyć, i pozostaw do ostygnięcia w temperaturze pokojowej."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Przygotowanie warstwy pistacjowej z białą czekoladą",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Rozpuść białą czekoladę i śmietanę razem w kąpieli wodnej. Zdejmij z ognia i wmieszaj posiekane pistacje."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Wyłóż formę do ciasta o średnicy 20 cm taśmą acetatową. Umieść obręcz na talerzu do serwowania."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Dodaj ciasto pistacjowe, rozsmaruj białą czekoladę z pistacjami na wierzchu."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 porcja",
+    "calories": "390 kcal",
+    "fatContent": "24.8 g",
+    "saturatedFatContent": "12.4 g",
+    "carbohydrateContent": "38.5 g",
+    "sugarContent": "31.5 g",
+    "proteinContent": "6.9 g",
+    "fiberContent": "4.4 g",
+    "sodiumContent": "39 mg"
+  }
+}
